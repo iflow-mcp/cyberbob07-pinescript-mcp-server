@@ -6,7 +6,7 @@
 
 import { FastMCP } from 'fastmcp';
 import { z } from 'zod';
-import { config, loadUserConfig, saveUserConfig, resetConfig, PineScriptConfig } from './userConfig';
+import { config, loadUserConfig, saveUserConfig, resetConfig, PineScriptConfig } from './userConfig.js';
 
 export function registerConfigTools(mcp: FastMCP): void {
   // Register the MCP tools for configuration management

@@ -2,7 +2,7 @@
  * Handles automatic fixing of common PineScript syntax errors
  */
 
-import { detectPinescriptSyntaxErrors } from '../utils/errorDetector';
+import { detectPinescriptSyntaxErrors } from '../utils/errorDetector.js';
 
 export interface FixResult {
   fixed: boolean;

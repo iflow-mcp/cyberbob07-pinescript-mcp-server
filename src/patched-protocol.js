@@ -6,7 +6,7 @@
  */
 
 // Import original protocol
-import * as protocol from '@modelcontextprotocol/sdk/dist/esm/shared/protocol.js';
+import * as protocol from '../node_modules/@modelcontextprotocol/sdk/dist/esm/shared/protocol.js';
 
 // Log that we're applying the patch
 console.log('Applying MCP protocol patch: Extending default timeout to 5 minutes');
@@ -27,5 +27,5 @@ export function createRequestOptions(options = {}) {
 }
 
 // Export everything from the original module and our patched values
-export * from '@modelcontextprotocol/sdk/dist/esm/shared/protocol.js';
+export * from '../node_modules/@modelcontextprotocol/sdk/dist/esm/shared/protocol.js';
 export { DEFAULT_REQUEST_TIMEOUT }; 
